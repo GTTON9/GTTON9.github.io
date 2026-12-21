@@ -64,6 +64,8 @@ h3 { font-size: 16px; margin: 0 0 6px; }
 h3.sub { margin: 24px 0 8px; }
 .plain { padding-left: 20px; margin: 0; }
 .teach { list-style: none; padding: 0; margin: 0; }
-.teach li { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; border-bottom: 1px dashed var(--line); }
-.teach li span:last-child { color: var(--muted); font-size: 15px; white-space: nowrap; }
+.teach li { display: grid; grid-template-columns: 7.5em minmax(0,1fr) auto; gap: 16px; align-items: baseline; padding: 6px 0; border-bottom: 1px dashed var(--line); }
+.teach .code { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.teach .term { color: var(--muted); font-size: 15px; white-space: nowrap; }
+@media (max-width: 640px) { .teach li { grid-template-columns: 6.5em minmax(0,1fr); row-gap: 0; } .teach .term { grid-column: 2; } }
 .date { min-width: 84px; }
